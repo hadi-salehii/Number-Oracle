@@ -1,4 +1,4 @@
-# Number Oracle 🔮
+# Number Oracle 
 
 A simple and interactive random number generator built with Python and CustomTkinter.
 
